@@ -1,0 +1,211 @@
+Matchday,Home Team,Away Team,Prediction,Prediction Probability,Actual Result,Prediction Result
+7,Bournemouth,Fulham,Home Win,62.786689484839165,H,1
+7,Leeds,Tottenham,Away Win,65.81567641022147,A,1
+7,Arsenal,West Ham,Home Win,81.50984648563106,H,1
+7,Man United,Sunderland,Draw,43.26257515054342,H,0
+7,Chelsea,Liverpool,Away Win,57.295326734400334,H,0
+7,Aston Villa,Burnley,Home Win,58.03812819084383,H,1
+7,Everton,Crystal Palace,Draw,52.5253087569652,H,0
+7,Newcastle,Nott'm Forest,Home Win,42.52264722250392,H,1
+7,Wolves,Brighton,Away Win,90.2126682247767,D,0
+7,Brentford,Man City,Away Win,55.07445725585368,A,1
+8,Nott'm Forest,Chelsea,Away Win,92.75819396088994,A,1
+8,Brighton,Newcastle,Draw,100.0,H,0
+8,Burnley,Leeds,Home Win,51.903262709877666,H,1
+8,Crystal Palace,Bournemouth,Draw,28.00759721290234,D,1
+8,Man City,Everton,Home Win,62.036494986036985,H,1
+8,Sunderland,Wolves,Home Win,60.25618890759272,H,1
+8,Fulham,Arsenal,Draw,38.96472954036838,A,0
+8,Tottenham,Aston Villa,Draw,53.084797600460256,A,0
+8,Liverpool,Man United,Home Win,84.40744257124454,A,0
+8,West Ham,Brentford,Away Win,83.64300767070544,A,1
+9,Leeds,West Ham,Draw,31.654482571675295,H,0
+9,Chelsea,Sunderland,Home Win,44.51749419089066,A,0
+9,Newcastle,Fulham,Home Win,62.405653297848765,H,1
+9,Man United,Brighton,Home Win,44.68352025793209,H,1
+9,Brentford,Liverpool,Away Win,41.236526529973496,H,0
+9,Arsenal,Crystal Palace,Home Win,58.39339449516293,H,1
+9,Aston Villa,Man City,Away Win,75.20715295858894,H,0
+9,Bournemouth,Nott'm Forest,Home Win,71.32825885072722,H,1
+9,Wolves,Burnley,Away Win,55.57029502408658,A,1
+9,Everton,Tottenham,Away Win,49.74484230925518,A,1
+10,Brighton,Leeds,Home Win,68.45445378781847,H,1
+10,Burnley,Arsenal,Draw,50.379464619708045,A,0
+10,Crystal Palace,Brentford,Home Win,43.22291705858947,H,1
+10,Fulham,Wolves,Home Win,53.564191546977455,H,1
+10,Nott'm Forest,Man United,Away Win,62.79734695671431,D,0
+10,Tottenham,Chelsea,Away Win,75.07085141237731,A,1
+10,Liverpool,Aston Villa,Draw,32.85721786441256,H,0
+10,West Ham,Newcastle,Away Win,47.242838382629586,H,0
+10,Man City,Bournemouth,Home Win,72.71511444308845,H,1
+10,Sunderland,Everton,Home Win,74.26919875426982,D,0
+11,Tottenham,Man United,Draw,27.744632148261527,D,1
+11,Everton,Fulham,Home Win,45.20283165088531,H,1
+11,West Ham,Burnley,Away Win,75.99318434642544,H,0
+11,Sunderland,Arsenal,Draw,41.725246237264955,D,1
+11,Chelsea,Wolves,Home Win,57.0148004486852,H,1
+11,Aston Villa,Bournemouth,Away Win,44.74216738705441,H,0
+11,Man City,Liverpool,Home Win,64.63156357923202,H,1
+11,Brentford,Newcastle,Home Win,47.01942998952191,H,1
+11,Nott'm Forest,Leeds,Draw,26.37905099248316,H,0
+11,Crystal Palace,Brighton,Home Win,45.209755758303615,D,0
+12,Burnley,Chelsea,Away Win,75.85469386678274,A,1
+12,Bournemouth,West Ham,Home Win,58.22394143952668,D,0
+12,Newcastle,Man City,Away Win,67.08281874404892,H,0
+12,Brighton,Brentford,Home Win,58.43173838869744,H,1
+12,Liverpool,Nott'm Forest,Home Win,71.23763657305518,A,0
+12,Wolves,Crystal Palace,Away Win,92.73834363013204,A,1
+12,Fulham,Sunderland,Home Win,42.80729058174803,H,1
+12,Leeds,Aston Villa,Draw,40.16146686886718,A,0
+12,Arsenal,Tottenham,Draw,40.12493228632177,H,0
+12,Man United,Everton,Home Win,47.916317827506106,A,0
+13,Sunderland,Bournemouth,Home Win,64.9002553345669,H,1
+13,Everton,Newcastle,Home Win,42.30265650608649,A,0
+13,Brentford,Burnley,Home Win,64.32861353591014,H,1
+13,Man City,Leeds,Home Win,91.5610002272485,H,1
+13,Tottenham,Fulham,Home Win,49.02426568637285,A,0
+13,Crystal Palace,Man United,Home Win,42.571046310903064,A,0
+13,Chelsea,Arsenal,Away Win,58.935763235349285,D,0
+13,Aston Villa,Wolves,Home Win,75.78092236030966,H,1
+13,West Ham,Liverpool,Away Win,76.81412266048787,A,1
+13,Nott'm Forest,Brighton,Away Win,61.85980819821999,A,1
+14,Bournemouth,Everton,Home Win,49.90072225089542,A,0
+14,Fulham,Man City,Draw,36.75786897437114,A,0
+14,Newcastle,Tottenham,Away Win,68.37048356848814,D,0
+14,Arsenal,Brentford,Home Win,89.25898672704385,H,1
+14,Brighton,Aston Villa,Home Win,41.86914908536833,A,0
+14,Burnley,Crystal Palace,Away Win,62.92298854670134,A,1
+14,Wolves,Nott'm Forest,Away Win,68.54721780208845,A,1
+14,Leeds,Chelsea,Away Win,82.68066693830943,H,0
+14,Liverpool,Sunderland,Draw,35.17418046050646,D,1
+14,Man United,West Ham,Home Win,45.556508233984886,D,0
+15,Aston Villa,Arsenal,Draw,36.47141356888427,H,0
+15,Bournemouth,Chelsea,Away Win,49.38771186500174,D,0
+15,Everton,Nott'm Forest,Draw,31.996118645089332,H,0
+15,Man City,Sunderland,Home Win,63.59040521363216,H,1
+15,Newcastle,Burnley,Home Win,61.44327777352005,H,1
+15,Tottenham,Brentford,Home Win,41.867103733318636,H,1
+15,Leeds,Liverpool,Away Win,41.43555437293294,D,0
+15,Brighton,West Ham,Home Win,45.96652313079862,D,0
+15,Fulham,Crystal Palace,Away Win,56.27144407071655,A,1
+15,Wolves,Man United,Away Win,82.66727557911007,A,1
+16,Chelsea,Everton,Draw,32.366859478440766,H,0
+16,Liverpool,Brighton,Away Win,44.99670281329286,H,0
+16,Burnley,Fulham,Draw,35.342964319329475,A,0
+16,Arsenal,Wolves,Home Win,90.34657821746569,H,1
+16,Crystal Palace,Man City,Away Win,54.92066234998756,A,1
+16,Nott'm Forest,Tottenham,Away Win,88.4746376065468,H,0
+16,Sunderland,Newcastle,Home Win,47.86152976100138,H,1
+16,West Ham,Aston Villa,Away Win,80.60212365574097,A,1
+16,Brentford,Leeds,Home Win,79.30879060710284,D,0
+16,Man United,Bournemouth,Home Win,56.511007316610694,D,0
+17,Newcastle,Chelsea,Away Win,65.42285579437156,D,0
+17,Bournemouth,Burnley,Home Win,64.55193240327931,D,0
+17,Brighton,Sunderland,Home Win,54.35424886208702,D,0
+17,Man City,West Ham,Home Win,70.51914060371199,H,1
+17,Wolves,Brentford,Away Win,58.09727016072339,A,1
+17,Tottenham,Liverpool,Away Win,47.46647720805475,A,1
+17,Everton,Arsenal,Away Win,52.49642958792299,A,1
+17,Leeds,Crystal Palace,Away Win,66.834383119865,H,0
+17,Aston Villa,Man United,Home Win,44.871733943360475,H,1
+17,Fulham,Nott'm Forest,Home Win,50.06658754920188,H,1
+18,Man United,Newcastle,Draw,26.254675481457568,H,0
+18,Brentford,Bournemouth,Home Win,61.18194294352455,H,1
+18,Nott'm Forest,Man City,Away Win,79.48113290964807,A,1
+18,Liverpool,Wolves,Home Win,70.54285680594732,H,1
+18,Arsenal,Brighton,Home Win,76.76492428928566,H,1
+18,West Ham,Fulham,Away Win,64.8739396851003,A,1
+18,Chelsea,Aston Villa,Draw,27.80436882283523,A,0
+18,Burnley,Everton,Away Win,45.36503049051386,D,0
+18,Sunderland,Leeds,Home Win,75.2505375056196,D,0
+18,Crystal Palace,Tottenham,Away Win,66.63739554399508,A,1
+19,Burnley,Newcastle,Draw,38.40863201047641,A,0
+19,Chelsea,Bournemouth,Home Win,53.87454351149286,D,0
+19,Nott'm Forest,Everton,Away Win,45.77936421902682,A,1
+19,West Ham,Brighton,Away Win,70.33874041716295,D,0
+19,Arsenal,Aston Villa,Home Win,65.18435506308946,H,1
+19,Man United,Wolves,Home Win,72.6773516833296,D,0
+19,Brentford,Tottenham,Away Win,43.68112324393007,D,0
+19,Sunderland,Man City,Away Win,48.68177649427097,D,0
+19,Crystal Palace,Fulham,Away Win,43.43753540322802,D,0
+19,Liverpool,Leeds,Home Win,63.31990989081107,D,0
+20,Aston Villa,Nott'm Forest,Home Win,58.959881027914676,H,1
+20,Brighton,Burnley,Home Win,62.27016315629815,H,1
+20,Wolves,West Ham,Away Win,74.43542363347245,H,0
+20,Bournemouth,Arsenal,Draw,39.39909748749266,A,0
+20,Leeds,Man United,Away Win,43.24605792802402,D,0
+20,Everton,Brentford,Home Win,43.26759144063644,A,0
+20,Newcastle,Crystal Palace,Away Win,52.95801455006632,H,0
+20,Tottenham,Sunderland,Draw,39.69657528404081,D,1
+20,Fulham,Liverpool,Draw,22.48925094210656,D,1
+20,Man City,Chelsea,Home Win,50.756031710473394,D,0
+21,West Ham,Nott'm Forest,Away Win,47.44819058066659,A,1
+21,Bournemouth,Tottenham,Away Win,48.07982584647016,H,0
+21,Brentford,Sunderland,Home Win,55.52243718075564,H,1
+21,Crystal Palace,Aston Villa,Away Win,56.29357414681492,D,0
+21,Everton,Wolves,Home Win,54.03485973448884,D,0
+21,Fulham,Chelsea,Away Win,60.21575106304265,H,0
+21,Man City,Brighton,Home Win,71.95240362344244,D,0
+21,Burnley,Man United,Away Win,65.61496698287272,D,0
+21,Newcastle,Leeds,Home Win,63.3150545969669,H,1
+21,Arsenal,Liverpool,Home Win,76.36695891366709,D,0
+22,Man United,Man City,Away Win,62.51318721338676,H,0
+22,Chelsea,Brentford,Home Win,43.26314526803024,H,1
+22,Leeds,Fulham,Home Win,45.90809362153004,H,1
+22,Liverpool,Burnley,Home Win,61.09010976548743,D,0
+22,Sunderland,Crystal Palace,Draw,31.852872048329218,H,0
+22,Tottenham,West Ham,Home Win,40.237368237531065,A,0
+22,Nott'm Forest,Arsenal,Away Win,75.01026568446365,D,0
+22,Wolves,Newcastle,Away Win,72.0800796070847,D,0
+22,Aston Villa,Everton,Home Win,42.27564483111107,A,0
+22,Brighton,Bournemouth,Home Win,59.44247049920423,D,0
+23,West Ham,Sunderland,Draw,32.11347122142441,H,0
+23,Burnley,Tottenham,Away Win,71.16900941653604,D,0
+23,Fulham,Brighton,Home Win,41.03409078364127,H,1
+23,Man City,Wolves,Home Win,82.11498939001936,H,1
+23,Bournemouth,Liverpool,Away Win,41.02393511659901,H,0
+23,Crystal Palace,Chelsea,Away Win,66.88879209446125,A,1
+23,Brentford,Nott'm Forest,Home Win,63.8144818778767,A,0
+23,Arsenal,Man United,Home Win,73.15730390558265,A,0
+23,Newcastle,Aston Villa,Away Win,42.13791236209132,A,1
+23,Everton,Leeds,Home Win,43.22092628441086,D,0
+24,Brighton,Everton,Draw,32.49728826650954,D,1
+24,Leeds,Arsenal,Away Win,51.608024949778816,A,1
+24,Wolves,Bournemouth,Away Win,75.36598647973362,A,1
+24,Chelsea,West Ham,Home Win,50.71038514280539,H,1
+24,Liverpool,Newcastle,Draw,33.259814456220006,H,0
+24,Aston Villa,Brentford,Home Win,57.61325888380316,A,0
+24,Man United,Fulham,Home Win,50.91873991904057,H,1
+24,Nott'm Forest,Crystal Palace,Away Win,61.158178016403696,D,0
+24,Tottenham,Man City,Away Win,64.91794811602387,D,0
+24,Sunderland,Burnley,Home Win,68.31728191897885,H,1
+25,Leeds,Nott'm Forest,Draw,27.066821347170933,H,0
+25,Arsenal,Sunderland,Home Win,76.11213734017697,H,1
+25,Newcastle,Brentford,Home Win,45.19458039352739,A,0
+25,Burnley,West Ham,Away Win,45.721205120839684,A,1
+25,Man United,Tottenham,Away Win,46.899200528011484,H,0
+25,Wolves,Chelsea,Away Win,90.36644526521064,A,1
+25,Bournemouth,Aston Villa,Away Win,42.11061998166889,D,0
+25,Fulham,Everton,Draw,31.698515038420116,A,0
+25,Brighton,Crystal Palace,Draw,28.469224540958127,A,0
+25,Liverpool,Man City,Away Win,45.600068352604886,A,1
+26,Chelsea,Leeds,Home Win,60.85359655201491,D,0
+26,Everton,Bournemouth,Away Win,46.07777717271865,A,1
+26,Tottenham,Newcastle,Draw,30.023177210444775,A,0
+26,West Ham,Man United,Away Win,77.14509813914134,D,0
+26,Aston Villa,Brighton,Home Win,48.039992739515334,H,1
+26,Sunderland,Liverpool,Home Win,53.314523751745014,A,0
+26,Crystal Palace,Burnley,Draw,26.610849297611278,A,0
+26,Nott'm Forest,Wolves,Home Win,46.40603913891372,D,0
+26,Man City,Fulham,Home Win,76.61546195951881,H,1
+26,Brentford,Arsenal,Away Win,49.58314615923774,D,0
+27,Bournemouth,Man United,Away Win,41.28023503062748,,0
+27,Wolves,Arsenal,Away Win,87.68424021259844,,0
+27,Brighton,Liverpool,Draw,24.47637146885264,,0
+27,Fulham,Burnley,Home Win,60.633616894546286,,0
+27,Everton,Chelsea,Away Win,72.59633232736253,,0
+27,Leeds,Brentford,Home Win,40.89702908935307,,0
+27,Newcastle,Sunderland,Home Win,61.865772025587916,,0
+27,Aston Villa,West Ham,Home Win,52.10249150328446,,0
+27,Tottenham,Nott'm Forest,Draw,28.57979448618519,,0
+27,Man City,Crystal Palace,Home Win,59.14001024363124,,0

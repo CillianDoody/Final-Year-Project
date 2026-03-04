@@ -1,0 +1,21 @@
+Pos,Team,Home Matches Played,Home Wins,Home Draw,Home Losses,Home Goals For,Home Goals Against,Home Goal Difference,Home Points
+1,Man City,13,10,2,1,32,8,24,32
+2,Arsenal,13,10,2,1,31,8,23,32
+3,Brentford,13,7,4,2,24,13,11,25
+4,Sunderland,13,7,5,1,21,10,11,26
+5,Man United,13,8,3,2,25,15,10,27
+6,Aston Villa,13,9,1,3,19,10,9,28
+7,Chelsea,13,6,4,3,22,15,7,22
+8,Liverpool,13,7,3,3,21,14,7,24
+9,Fulham,13,7,2,4,22,16,6,23
+10,Bournemouth,13,6,5,2,20,14,6,23
+11,Brighton,13,5,6,2,20,14,6,21
+12,Newcastle,13,7,2,4,24,20,4,23
+13,Leeds,13,6,4,3,22,18,4,22
+14,Tottenham,13,2,4,7,16,18,-2,10
+15,Everton,13,4,4,5,16,18,-2,16
+16,Crystal Palace,13,2,6,5,13,18,-5,12
+17,Nott'm Forest,13,3,4,6,13,18,-5,13
+18,Burnley,13,2,4,7,12,19,-7,10
+19,West Ham,13,3,2,8,17,27,-10,11
+20,Wolves,13,1,2,10,11,28,-17,5
